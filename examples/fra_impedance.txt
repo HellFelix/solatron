@@ -1,0 +1,8 @@
+# Impedance of a component with the 1260 alone (Z = V2/I), wired as in
+# docs/measuring.md.
+# Run with:  solartron -a 12 --script examples/fra_impedance.txt
+# (or --sim to use the simulated Randles cell)
+:zpoint rcp f=1k                 # one point at 1 kHz: R and C as if in parallel
+:zmeas randles fra_impedance     # 100 kHz -> 10 Hz into logs/fra_impedance.csv
+# then run the plot command the log shows:
+#   uv run visualize/plot_impedance.py logs/fra_impedance.csv --model randles

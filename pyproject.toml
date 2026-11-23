@@ -1,0 +1,18 @@
+[project]
+name = "solartron-visualize"
+version = "0.1.0"
+description = "Plots and component fits for the CSV files solartron writes"
+requires-python = ">=3.15"
+dependencies = ["plotly", "numpy", "kaleido", "scipy"]
+
+[dependency-groups]
+dev = ["pyright", "ruff", "pytest"]
+
+[tool.pyright]
+typeCheckingMode = "strict"
+reportMissingTypeStubs = false
+reportUnknownMemberType = false
+extraPaths = ["visualize"]
+
+[tool.pytest.ini_options]
+pythonpath = ["visualize"]
